@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
-import {cp, mkdir, mkdtemp, readFile, readdir, rename, rm, writeFile} from "node:fs/promises";
+import {access, cp, mkdir, mkdtemp, readFile, readdir, rename, rm, writeFile} from "node:fs/promises";
 import {join} from "node:path";
 import {fileURLToPath} from "node:url";
 import {compilePack, extractPack} from "@foundryvtt/foundryvtt-cli";
@@ -53,9 +53,9 @@ function makeItem(stableId, catalogueKey, actorId, key, gear, index) {
 }
 
 function makeActor(stableId, actor) {
-  const {catalogueKey, name, tokenName, folderId, icon, characteristics, gear, profile} = actor;
+  const {catalogueKey, name, tokenName, folderId, icon, portrait, characteristics, gear, profile} = actor;
   const id = stableId("actor:" + catalogueKey);
-  const img = iconRoot + "/" + icon;
+  const img = portrait ?? iconRoot + "/" + icon;
   const hits = characteristics.reduce((sum, score) => sum + score, 0);
   return {
     _id: id,
@@ -158,6 +158,10 @@ async function campaignCatalogue(stableId) {
   }
   const gearBook = {...baseGear, ...campaignGear};
   const all = [...gangs, ...encounters];
+  await Promise.all(all.filter(record => record.portrait).map(async record => {
+    assert.match(record.portrait, /^assets\/[a-z0-9-]+\.(png|jpg|webp)$/, record.name);
+    await access(join(root, campaignModuleId, record.portrait));
+  }));
   const folders = [...new Set(all.map(record => record.folder))];
   const folderDocs = folders.map((name, index) => makeFolder(stableId, name, name, index));
   const folderIds = new Map(folderDocs.map(folder => [folder.name, folder._id]));
@@ -191,7 +195,8 @@ async function campaignCatalogue(stableId) {
     const profile = {schemaVersion: 1, role: record.role ?? folder, cue, primaryAocId, aocs, catalogueKey: key, source};
     const actor = makeActor(stableId, {
       catalogueKey: key, name, tokenName: record.tokenName ?? name, folderId: folderIds.get(folder),
-      icon, characteristics, gear, profile
+      icon, portrait: record.portrait ? `modules/${campaignModuleId}/${record.portrait}` : undefined,
+      characteristics, gear, profile
     });
     return record.animal ? makeAnimal(stableId, actor, record) : actor;
   });
