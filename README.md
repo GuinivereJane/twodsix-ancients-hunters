@@ -1,9 +1,9 @@
 # Ancients Hunters Encounter NPCs
 
-A referee compendium for Twodsix on Foundry VTT. It includes **46 Trivial Characters and one native Twodsix Animal**.
+A referee compendium for Twodsix on Foundry VTT. It includes **48 Trivial Characters and one native Twodsix Animal**.
 
 - Three members each for The Pride, Deck Nine Compact, Quiet Relay, The Chorus, The Outboarders, and Ward Seven, with primary Areas of Competence at +1, +2, and +3.
-- Encounter NPCs across Affinity Station, Leystroak, Crompton, and Effinity. The Crompton group includes two warden roles and the ridge cat.
+- Encounter NPCs across Affinity Station, Leystroak, Crompton, and Effinity. The Crompton Reserve folder includes the Head Warden for work permits and sale negotiations, the Reserve Scout Pilot for arrivals and departures, the Lead Warden and Reserve Warden for the ground patrol, and the Ridge Cat at Three Steps.
 - A **Four Crates for Affinity** folder with Nello Barresi and his portrait, plus seven actors for the berth dispute, handoff, and cargo recovery.
 - A **Claw Walk Evacuation** folder with the militia corporal, two militia thugs, Tesh “Soft Paw” Marr, and two Pride gangers.
 - Equipment, encounter cues, and unlinked prototype tokens for repeated scene placement.

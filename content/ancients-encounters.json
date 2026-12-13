@@ -136,6 +136,34 @@
     "source": "Ancient Hunts/Nine Rings/Nine Rings.md"
   },
   {
+    "key": "crompton-head-warden",
+    "folder": "Crompton Reserve",
+    "name": "Crompton Head Warden",
+    "role": "Head warden of Crompton Reserve",
+    "level": 3,
+    "characteristics": [7, 7, 8],
+    "primary": {"label": "Reserve administration", "scope": "Arrange work visits, authorize removal and export, and negotiate the reserve’s share of a sale."},
+    "secondary": {"label": "Field survey", "scope": "Read a site sketch, assess the remaining ledge and agree on repairs to the road.", "dm": 2},
+    "cue": "The drill photo and marker 47-B earn an escorted work day. A noble introduction can get the crew in that afternoon on an Average (8+) Diplomat (SOC) check. Before a lift, ask how they will repair the cut and who will take the block. For examination, witness the lift and keep the block in reserve custody unless a lab signs for a loan. For a sale, offer an export release for 20% of the sale price. An Average (8+) Broker (INT) or Diplomat (SOC) check brings the share down to 10%.",
+    "gear": ["route-tablet", "inspection-camera", "comm"],
+    "icon": "admin.svg",
+    "source": "Ancient Hunts/The White Collar/The White Collar.md"
+  },
+  {
+    "key": "crompton-reserve-scout-pilot",
+    "folder": "Crompton Reserve",
+    "name": "Crompton Reserve Scout Pilot",
+    "role": "Pilot of the reserve’s armed scout/courier",
+    "level": 2,
+    "characteristics": [7, 8, 7],
+    "primary": {"label": "Scout piloting", "scope": "Fly the reserve scout/courier, escort a vessel and follow a ship that departs under a hold order."},
+    "secondary": {"label": "Traffic control", "scope": "Clear arrivals for the port, coordinate safari flights and relay a ranger’s hold request.", "dm": 1},
+    "cue": "On arrival, ask the free trader to state its business and confirm a port landing. A safari flight is over the western range. Answer departure in the same voice. Offer medical assistance for a reported injury. If a witness links the missing block to this crew or its vehicle, hold the ship on the pad for a ranger. Follow if it takes off under the order. With no outstanding report, wish the crew a safe jump.",
+    "gear": ["headset", "traffic-slate"],
+    "icon": "plane-pilot.svg",
+    "source": "Ancient Hunts/The White Collar/The White Collar.md"
+  },
+  {
     "key": "crompton-reserve-warden",
     "folder": "Crompton Reserve",
     "name": "Crompton Reserve Warden",
