@@ -301,5 +301,193 @@
     "equipment": ["Bonded-storage receipts"],
     "icon": "id-card.svg",
     "source": "Sectors/Core/Chant/Leystroak/Jobs/Four Crates for Affinity.md"
+  },
+  {
+    "key": "claw-walk-corporal",
+    "folder": "Claw Walk Evacuation",
+    "name": "Militia Corporal",
+    "role": "Affinity militia auxiliary in charge of the cordon",
+    "characteristics": [
+      8,
+      7,
+      8
+    ],
+    "level": 2,
+    "primary": {
+      "label": "Patrol command",
+      "scope": "Give orders, assert custody, or size up a disturbance."
+    },
+    "secondary": {
+      "label": "Baton drill",
+      "dm": 1,
+      "scope": "Use a baton or grapple during an arrest."
+    },
+    "cue": "The runner on the stretcher threw a bottle at the corporal in the plaza. An offer to take a witnessed statement gives the corporal something to show for letting the kid go.",
+    "gear": [
+      "baton",
+      "light-vest",
+      "hand-comm"
+    ],
+    "equipment": [
+      "Auxiliary insignia"
+    ],
+    "icon": "security-card.svg",
+    "source": "Session Journal/2026-12-13.md"
+  },
+  {
+    "key": "claw-walk-baton-thug",
+    "folder": "Claw Walk Evacuation",
+    "name": "Militia Thug — Baton",
+    "role": "Militia auxiliary and the corporal’s loudest supporter",
+    "characteristics": [
+      9,
+      6,
+      7
+    ],
+    "level": 2,
+    "primary": {
+      "label": "Market brawling",
+      "scope": "Swing a baton, shove, or wrestle in a scuffle."
+    },
+    "secondary": {
+      "label": "Intimidation",
+      "dm": 1,
+      "scope": "Use threats to clear a path or demand obedience."
+    },
+    "cue": "Slaps a baton against an empty stall and orders the bearers to put the kid down. Looks to the corporal for permission as soon as anyone challenges the order.",
+    "gear": [
+      "baton",
+      "light-vest"
+    ],
+    "equipment": [
+      "Auxiliary armband"
+    ],
+    "icon": "cudgel.svg",
+    "source": "Session Journal/2026-12-13.md"
+  },
+  {
+    "key": "claw-walk-custody-thug",
+    "folder": "Claw Walk Evacuation",
+    "name": "Militia Thug — Custody",
+    "role": "Militia auxiliary assigned to take the runner in",
+    "characteristics": [
+      7,
+      8,
+      7
+    ],
+    "level": 1,
+    "primary": {
+      "label": "Custody duty",
+      "scope": "Grapple, apply restraints, or use a baton during an arrest."
+    },
+    "secondary": {
+      "label": "Observation",
+      "dm": 1,
+      "scope": "Distinguish witnesses in a crowd or spot someone in distress."
+    },
+    "cue": "Comes forward with open cuffs. A good look at the runner’s dressing is enough to make this auxiliary ask who will answer if the kid dies in custody.",
+    "gear": [
+      "baton",
+      "hand-comm"
+    ],
+    "equipment": [
+      "Restraint cuffs",
+      "Auxiliary armband"
+    ],
+    "icon": "id-card.svg",
+    "source": "Session Journal/2026-12-13.md"
+  },
+  {
+    "key": "tesh-marr",
+    "folder": "Claw Walk Evacuation",
+    "name": "Tesh “Soft Paw” Marr",
+    "role": "Pride protection collector on the Claw Walk",
+    "characteristics": [
+      7,
+      8,
+      7
+    ],
+    "level": 2,
+    "primary": {
+      "label": "Market mediation",
+      "scope": "Read a stallholder, settle a protection dispute, or offer someone a way to back down."
+    },
+    "secondary": {
+      "label": "Close scuffles",
+      "dm": 1,
+      "scope": "Grapple, break a hold, or use implanted claws."
+    },
+    "cue": "The runner’s mother lights the lamp Tesh collected for this morning. Tesh steps between the corporal and the stretcher, claws tucked away. Once the last patient clears the market, Tesh can drop the shutter.",
+    "gear": [
+      "retractable-claws",
+      "stock-ledger"
+    ],
+    "equipment": [
+      "Amber-and-black collector’s sash"
+    ],
+    "icon": "crossed-claws.svg",
+    "source": "Sectors/Core/Chant/Affinity/People/Tesh Marr.md"
+  },
+  {
+    "key": "claw-walk-pit-hand",
+    "folder": "Claw Walk Evacuation",
+    "name": "Pride Ganger — Pit Hand",
+    "role": "Pride pit regular backing Tesh",
+    "characteristics": [
+      9,
+      7,
+      8
+    ],
+    "level": 2,
+    "primary": {
+      "label": "Pit fighting",
+      "scope": "Grapple, shove, or fight with retractable claws."
+    },
+    "secondary": {
+      "label": "Pit etiquette",
+      "dm": 0,
+      "scope": "Read a challenge or recognise a public concession."
+    },
+    "cue": "Expects Soft Paw to fold. When Tesh steps forward, the pit hand quietly takes a place alongside. If Tesh wins the point in words, the pit hand lets the corporal leave.",
+    "gear": [
+      "retractable-claws",
+      "subdermal-armour"
+    ],
+    "equipment": [
+      "Black-and-amber pit wraps"
+    ],
+    "icon": "wolverine-claws.svg",
+    "source": "Session Journal/2026-12-13.md"
+  },
+  {
+    "key": "claw-walk-shutter-hand",
+    "folder": "Claw Walk Evacuation",
+    "name": "Pride Ganger — Shutter Hand",
+    "role": "Pride member minding the lower market shutters",
+    "characteristics": [
+      7,
+      9,
+      6
+    ],
+    "level": 2,
+    "primary": {
+      "label": "Market shutters",
+      "scope": "Work the shutters, spot an obstructed track, or find a way through the stalls."
+    },
+    "secondary": {
+      "label": "Street fighting",
+      "dm": 1,
+      "scope": "Scrap barehanded or use implanted claws in a brawl."
+    },
+    "cue": "Counts the stretchers past the amber lamp. Keeps a hand on the shutter control and waits for Tesh or the last bearer to give the word.",
+    "gear": [
+      "retractable-claws",
+      "handlamp"
+    ],
+    "equipment": [
+      "Amber-striped tail rig"
+    ],
+    "icon": "midnight-claw.svg",
+    "source": "Session Journal/2026-12-13.md"
   }
 ]
