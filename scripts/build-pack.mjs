@@ -72,7 +72,7 @@ function makeActor(stableId, actor) {
     },
     prototypeToken: {
       name: tokenName,
-      texture: {src: img},
+      texture: {src: actor.tokenImage ?? img},
       actorLink: false,
       appendNumber: true,
       disposition: 0,
@@ -158,9 +158,15 @@ async function campaignCatalogue(stableId) {
   }
   const gearBook = {...baseGear, ...campaignGear};
   const all = [...gangs, ...encounters];
-  await Promise.all(all.filter(record => record.portrait).map(async record => {
-    assert.match(record.portrait, /^assets\/[a-z0-9-]+\.(png|jpg|webp)$/, record.name);
-    await access(join(root, campaignModuleId, record.portrait));
+  await Promise.all(all.map(async record => {
+    if (record.portrait != null) {
+      assert.match(record.portrait, /^assets\/[a-z0-9-]+\.(png|jpg|webp)$/, record.name);
+      await access(join(root, campaignModuleId, record.portrait));
+    }
+    if (record.tokenImage != null) {
+      assert.match(record.tokenImage, /^assets\/tokens\/[a-z0-9-]+\.webp$/, record.name);
+      await access(join(root, campaignModuleId, record.tokenImage));
+    }
   }));
   const folders = [...new Set(all.map(record => record.folder))];
   const folderDocs = folders.map((name, index) => makeFolder(stableId, name, name, index));
@@ -196,6 +202,7 @@ async function campaignCatalogue(stableId) {
     const actor = makeActor(stableId, {
       catalogueKey: key, name, tokenName: record.tokenName ?? name, folderId: folderIds.get(folder),
       icon, portrait: record.portrait ? `modules/${campaignModuleId}/${record.portrait}` : undefined,
+      tokenImage: record.tokenImage ? `modules/${campaignModuleId}/${record.tokenImage}` : undefined,
       characteristics, gear, profile
     });
     return record.animal ? makeAnimal(stableId, actor, record) : actor;

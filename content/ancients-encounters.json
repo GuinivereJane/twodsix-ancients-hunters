@@ -429,6 +429,7 @@
     "key": "tesh-marr",
     "folder": "Claw Walk Evacuation",
     "name": "Tesh “Soft Paw” Marr",
+    "tokenImage": "assets/tokens/tesh-marr.webp",
     "role": "Pride protection collector on the Claw Walk",
     "characteristics": [
       7,
@@ -460,6 +461,7 @@
     "key": "claw-walk-pit-hand",
     "folder": "Claw Walk Evacuation",
     "name": "Pride Ganger — Pit Hand",
+    "tokenImage": "assets/tokens/claw-walk-pit-hand.webp",
     "role": "Pride pit regular backing Tesh",
     "characteristics": [
       9,
@@ -491,6 +493,7 @@
     "key": "claw-walk-shutter-hand",
     "folder": "Claw Walk Evacuation",
     "name": "Pride Ganger — Shutter Hand",
+    "tokenImage": "assets/tokens/claw-walk-shutter-hand.webp",
     "role": "Pride member minding the lower market shutters",
     "characteristics": [
       7,

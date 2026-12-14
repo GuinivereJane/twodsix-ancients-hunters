@@ -1,6 +1,7 @@
 [
   {
     "key": "pride-lamp-runner", "folder": "The Pride", "name": "Pride — Lamp Runner", "level": 1,
+    "tokenImage": "assets/tokens/pride-lamp-runner.webp",
     "characteristics": [6, 8, 7],
     "primary": {"label": "Claw Walk errands", "scope": "Recognise protected stalls, carry word between merchants, and calm a queue at the shutters."},
     "cue": "A stallholder has paid for protection, but someone keeps taking their amber lamp. The runner asks who was on the corridor last shift.",
@@ -9,6 +10,7 @@
   },
   {
     "key": "pride-collector", "folder": "The Pride", "name": "Pride — Market Collector", "level": 2,
+    "tokenImage": "assets/tokens/pride-collector.webp",
     "characteristics": [8, 7, 7],
     "primary": {"label": "Market collections", "scope": "Settle fee disputes, read a trader's mood, and enforce bargains under Pride protection."},
     "secondary": {"label": "Pit fighting", "scope": "Grapple or use implanted claws in a close bout.", "dm": 1},
@@ -18,6 +20,7 @@
   },
   {
     "key": "pride-pit-second", "folder": "The Pride", "name": "Pride — Pit Second", "level": 3,
+    "tokenImage": "assets/tokens/pride-pit-second.webp",
     "characteristics": [9, 8, 9],
     "primary": {"label": "Pit fighting", "scope": "Fight at arm's length, assess a challenger, or train a prospect for a bout."},
     "secondary": {"label": "Pride protocol", "scope": "Arrange a challenge or read the standing of a crew inside the Lion's Den.", "dm": 2},

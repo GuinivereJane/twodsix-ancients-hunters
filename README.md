@@ -8,6 +8,12 @@ A referee compendium for Twodsix on Foundry VTT. It includes **48 Trivial Charac
 - A **Claw Walk Evacuation** folder with the militia corporal, two militia thugs, Tesh “Soft Paw” Marr, and two Pride gangers.
 - Equipment, encounter cues, and unlinked prototype tokens for repeated scene placement.
 
+## Pride tokens
+
+The Lamp Runner, Market Collector and Pit Second in **The Pride** and Tesh “Soft Paw” Marr, Pit Hand and Shutter Hand in **Claw Walk Evacuation** each have a transparent, top-down prototype token. Import an actor from the compendium and drag it onto a scene to use its token. Character sheet artwork stays separate.
+
+Updating the module leaves existing world actors and placed tokens unchanged. For an actor you have customized, set its prototype token image to the matching WebP in `modules/twodsix-ancients-hunters/assets/tokens/` to keep your edits.
+
 ## Claw Walk Evacuation
 
 Three militia auxiliaries stop the wounded runner’s stretcher. Tesh answers the stallholder’s amber lamp. The two other Pride members can join if you want more people at the shutter. The physical scores, ratings, gear and supporting roles below are referee choices for this scene.
